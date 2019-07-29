@@ -1,0 +1,3 @@
+Prior to running the peak_voxel script, the preprocessed fMRI data must be resliced to match the atlas that the ROI is being chosen from. In order to do this, the roi_reslice_lj script must be run for every mean functional scan that an ROI will be drawn for. Specify the atlas that will be used in the peak_roi_lj script in line 8, and specify the name of the functional scan needing to be resliced in line 9.
+
+_You may receive an error if NiiStat is not downloaded or added to the Matlab path. _
