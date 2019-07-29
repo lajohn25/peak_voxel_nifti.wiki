@@ -5,5 +5,5 @@ For this script to work successfully, you will need the following:
 4. Organized data
  
 For ease of task completion, a script wrapper is included with the seed script. The wrapper assumes that your preprocessed fMRI data is organized in the following way:
-![file_image_layout](https://photos.app.goo.gl/eco5WhjcZzb8wr99A)
 
+![](https://photos.google.com/search/_tra_/photo/AF1QipN5dK5lpX3PvP-VJ_oVyngOK27bzioVrkqVlvkj)
